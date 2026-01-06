@@ -11,7 +11,7 @@ Here is a table.
 
 [shannon.pestka@gmail.com](mailto:shannon.pestka@gmail.com)
 
-![inspiration pic](inspiration.png)
+![inspiration pic](https://github.com/shannonpestka/documentation/blob/0535f8deb92e9d6d5977263cd49e1b069190a436/inspiration.png)
 
 
 ## Heading 2
